@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RGV Tree Care website preview</title>
+<meta name="claude:search" content="A website preview for a Rio Grande Valley tree service: tree removal, trimming and pruning, stump removal and stump grinding. Visitors browse a project photo slideshow, request a quote through a step-by-step form, and chat with an after-hours assistant. Deep green and safety-yellow landing page, like a local contractor's homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--g:#0f2a1c;--g2:#173d29;--y:#d7f23a;--bg:light-dark(#ffffff,#0b1a12);--ink:light-dark(#13201a,#e9f0ea);--mut:light-dark(#4b5a52,#a9b8ae);--card:light-dark(#f1f5ef,#12261a);--line:light-dark(#d9e2da,#22392b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;font-stretch:80%;font-weight:850;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:22px;font-stretch:90%}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid transparent;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.y{background:var(--y);color:#0f2a1c}.btn.o{border-color:currentColor;background:none;color:inherit}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--g);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:850 21px Archivo,sans-serif;font-stretch:80%;letter-spacing:.01em}
+.badge{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;flex:none}.badge img{width:34px;height:34px;object-fit:contain}
+nav a.fb{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#1877f2;color:#fff;opacity:1}
+.brand{background:#fff;border-radius:20px;padding:18px 22px;display:inline-block;margin-bottom:26px}.brand img{width:min(300px,62vw);height:auto}
+.rev{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}.rev blockquote{margin:0;background:var(--card);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}.rev .s{color:#e0a800;letter-spacing:2px}.rev p{margin:0;font-size:17px}.rev cite{font-style:normal;font-weight:600;color:var(--mut);margin-top:auto}
+@media(max-width:900px){.rev{grid-template-columns:1fr}}
+.fbband{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:36px;padding:22px 26px;border-radius:18px;background:#1877f2;color:#fff}.fbband b{font-size:18px}.fbband .btn{background:#fff;color:#1877f2}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{text-decoration:none;font-weight:500;opacity:.85}nav a:hover{opacity:1}
+header .btn{min-height:42px;padding:0 16px}
+@media(max-width:860px){nav{display:none}header .btn.y{margin-left:auto}}
+@media(max-width:420px){.logo span{display:none}}
+/* hero */
+.hero{background:var(--g);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;padding-top:40px;padding-bottom:56px}
+.hero p.lead{font-size:19px;color:#cfe0d3;max-width:34em;margin:20px 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stars{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:32px;font-size:15px;color:#cfe0d3}
+.stars b{color:#fff;font-size:18px}.stars .s{color:var(--y);letter-spacing:2px}
+.hero figure{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;max-height:640px}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero figcaption{position:absolute;left:14px;bottom:14px;background:rgba(15,42,28,.85);padding:8px 14px;border-radius:999px;font-size:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:28px}.hero figure{aspect-ratio:4/3}}
+/* trust band */
+.band{background:var(--y);color:#0f2a1c}
+.band .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;font-weight:600}
+.band strong{font:850 24px Archivo,sans-serif;font-stretch:80%}
+section{padding:80px 0}
+.sub{color:var(--mut);max-width:40em;margin:14px 0 0;font-size:17px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
+.svc article{background:var(--card);border-radius:18px;padding:26px}
+.svc svg{width:44px;height:44px;margin-bottom:18px}
+.svc p{color:var(--mut);margin:10px 0 0}
+@media(max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+/* slideshow */
+.proj{background:var(--g);color:#fff}
+.proj .sub{color:#cfe0d3}
+.head{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:none;color:#fff;font-size:22px;cursor:pointer}
+.arrows button:hover{background:var(--y);color:var(--g);border-color:var(--y)}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding-bottom:12px;scrollbar-width:thin}
+.slide{flex:0 0 min(420px,82vw);scroll-snap-align:start;margin:0}
+.slide img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.slide figcaption{margin-top:12px}.slide figcaption b{display:block;font-size:17px}.slide figcaption span{color:#cfe0d3;font-size:15px}
+.dots{display:flex;gap:8px;margin-top:20px}
+.dots button{width:12px;height:12px;border-radius:50%;border:0;background:#ffffff55;cursor:pointer;padding:0}
+.dots button[aria-current=true]{background:var(--y);width:32px;border-radius:6px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
+.why div{border-top:3px solid var(--g2);padding-top:16px}
+:root[data-theme=dark] .why div{border-color:var(--y)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .why div{border-color:var(--y)}}
+.why b{display:block;font:850 40px Archivo,sans-serif;font-stretch:80%}
+.why span{color:var(--mut)}
+@media(max-width:860px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:44px 20px 0 0}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:32px;height:32px;border-radius:50%;background:var(--y);color:#0f2a1c;font-weight:700;display:grid;place-items:center}
+.steps li::after{content:"";position:absolute;top:15px;left:40px;right:8px;height:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--mut);margin:6px 0 0}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.steps li{padding:0 0 22px 48px}.steps li::after{display:none}}
+.area{background:var(--card)}
+.cities{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.cities span{padding:8px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-weight:500}
+.cta{background:var(--g);color:#fff;text-align:center}
+.cta p{color:#cfe0d3;font-size:18px}
+footer{background:#07150d;color:#b9c9bd;padding:44px 0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer b{color:#fff}
+/* quote view */
+#quote-view{display:none;background:var(--card);min-height:calc(100vh - 68px);padding:48px 0 80px}
+body.q #home-view{display:none}body.q #quote-view{display:block}
+.qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px;margin-top:28px;align-items:start}
+@media(max-width:900px){.qgrid{grid-template-columns:1fr}}
+form,.aside{background:var(--bg);border-radius:20px;padding:28px;border:1px solid var(--line)}
+.prog{display:flex;gap:6px;margin-bottom:24px}.prog i{flex:1;height:6px;border-radius:3px;background:var(--line)}.prog i.on{background:var(--g2)}
+:root[data-theme=dark] .prog i.on{background:var(--y)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .prog i.on{background:var(--y)}}
+fieldset{border:0;padding:0;margin:0;display:none}fieldset.on{display:block}
+legend{font:850 26px Archivo,sans-serif;font-stretch:80%;margin-bottom:6px;padding:0}
+.hint{color:var(--mut);margin:0 0 18px}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:520px){.chips{grid-template-columns:1fr}}
+.chips label{display:flex;gap:12px;align-items:center;padding:16px;border:2px solid var(--line);border-radius:14px;cursor:pointer;font-weight:600;min-height:56px}
+.chips input{width:20px;height:20px;accent-color:#173d29}
+.chips label:has(input:checked){border-color:var(--g2);background:var(--card)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;font-weight:600;font-size:15px}
+.f input,.f select,.f textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+.f textarea{min-height:110px;resize:vertical}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.nav{display:flex;gap:12px;justify-content:space-between;margin-top:22px}
+.err{color:#c0392b;font-weight:600;min-height:1.4em;margin:6px 0 0}
+.done{text-align:center;padding:30px 10px}
+.done svg{width:64px;height:64px}
+.aside ul{padding-left:18px;color:var(--mut)}.aside h3{margin-bottom:8px}
+.demo{font-size:13px;color:var(--mut);margin-top:12px}
+/* chat */
+#chatbtn{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;gap:10px;background:var(--y);color:#0f2a1c;border:0;border-radius:999px;padding:0 20px 0 16px;height:56px;font:600 16px Inter,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+#chatbtn svg{width:24px;height:24px}
+#chat{position:fixed;right:18px;bottom:86px;z-index:41;width:min(380px,calc(100vw - 36px));height:min(560px,calc(100vh - 120px));background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden}
+#chat.open{display:flex}
+#chat .top{background:var(--g);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
+#chat .top small{display:block;color:#cfe0d3;font-size:13px}
+#chat .top button{margin-left:auto;background:none;border:0;color:#fff;font-size:24px;width:44px;height:44px;cursor:pointer}
+#msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px}
+.m.b{background:var(--card);border-bottom-left-radius:4px}
+.m.u{background:var(--g2);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.qr{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 10px}
+.qr button{border:1.5px solid var(--g2);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;font:500 14px Inter,sans-serif;cursor:pointer;min-height:40px}
+:root[data-theme=dark] .qr button{border-color:var(--y)}
+#chatf{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+#chatf input{flex:1;font:16px Inter,sans-serif;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+#chatf button{border:0;background:var(--g);color:#fff;border-radius:999px;padding:0 18px;font-weight:600;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" data-go="home"><i class="badge"><img src="img/logo-mark.png" alt=""></i><span>RGV TREE CARE</span></a>
+  <nav><a href="#services" data-go="home">Services</a><a href="#projects" data-go="home">Projects</a><a href="#reviews" data-go="home">Reviews</a><a href="#area" data-go="home">Service area</a><a href="https://www.facebook.com/jangel8913" target="_blank" rel="noopener" aria-label="RGV Tree Care on Facebook" class="fb"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.2V8H8v3.2h2.5V22H14V11.2h2.7l.4-3.2z"/></svg></a></nav>
+  <a class="btn o" href="tel:+19567564128" aria-label="Call (956) 756-4128">(956) 756-4128</a>
+  <a class="btn y" href="#quote">Free quote</a>
+ </div>
+</header>
+
+<main id="home-view">
+ <div class="hero" id="top">
+  <div class="wrap">
+   <div>
+    <div class="brand"><img src="img/logo.png" alt="RGV Tree Care, Quality Services, Reasonable Prices"></div>
+    <h1>Tree removal, trimming and stump grinding across the Rio Grande Valley</h1>
+    <p class="lead">Quality service at a fair price, from a single backyard palm to city and school district grounds. Tell us about the job and get a quote fast, day or night.</p>
+    <div class="ctas"><a class="btn y" href="#quote">Get a free quote</a><a class="btn o" href="tel:+19567564128">Call (956) 756-4128</a></div>
+    <div class="stars"><span><span class="s">★★★★★</span> <b>5.0</b> on Google</span><span><b>Open 24 hours</b></span><span><b>20+ years</b> experience</span></div>
+   </div>
+   <figure><img src="img/p3.jpg" alt="RGV Tree Care climber removing a dead palm"><figcaption>Our crew at work, Rio Grande Valley</figcaption></figure>
+  </div>
+ </div>
+
+ <div class="band"><div class="wrap"><strong>Trusted on public contracts</strong><span>Tree work for local cities and school districts</span><span>Residential and commercial</span><span>Full cleanup and haul-off</span></div></div>
+
+ <section id="services">
+  <div class="wrap">
+   <h2>What we do</h2>
+   <p class="sub">Four core services, done safely and cleaned up before we leave.</p>
+   <div class="svc" id="svc"></div>
+  </div>
+ </section>
+
+ <section class="proj" id="projects">
+  <div class="wrap">
+   <div class="head"><div><h2>Recent projects</h2><p class="sub">Real jobs from our crew across the Valley.</p></div>
+   <div class="arrows"><button type="button" id="prev" aria-label="Previous project">←</button><button type="button" id="next" aria-label="Next project">→</button></div></div>
+   <div class="track" id="track" tabindex="0" aria-label="Project photos"></div>
+   <div class="dots" id="dots"></div>
+   <div class="fbband"><div><b>See more of our work on Facebook</b><br>New jobs, before-and-afters and videos from the crew.</div><a class="btn" href="https://www.facebook.com/jangel8913" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20" fill="currentColor"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2C12 2 10.5 3.5 10.5 6.2V8H8v3.2h2.5V22H14V11.2h2.7l.4-3.2z"/></svg> Follow RGV Tree Care</a></div>
+  </div>
+ </section>
+
+ <section id="why">
+  <div class="wrap">
+   <h2>Why the Valley calls us</h2>
+   <div class="why">
+    <div><b>20+</b><span>Years of tree and palm experience</span></div>
+    <div><b>24/7</b><span>Phone and online help, even after hours</span></div>
+    <div><b>Public</b><span>Contract work for cities and school districts</span></div>
+    <div><b>4</b><span>Services under one crew, from trim to stump</span></div>
+   </div>
+   <ol class="steps">
+    <li><h3>Send the details</h3><p>Use the quote form, chat, or call. Photos help us price it right.</p></li>
+    <li><h3>Get your quote</h3><p>We confirm the scope and give you a clear price.</p></li>
+    <li><h3>We do the work</h3><p>Trained climbers and the right equipment for the job.</p></li>
+    <li><h3>Clean and done</h3><p>Debris hauled off and the yard left tidy.</p></li>
+   </ol>
+  </div>
+ </section>
+
+ <section id="reviews">
+  <div class="wrap">
+   <h2>5.0 stars from every Google review</h2>
+   <p class="sub">A few words from customers across the Valley.</p>
+   <div class="rev">
+    <blockquote><span class="s">★★★★★</span><p>"Jose is prompt, professional and knowledgeable about trees." He took on a large oak that hadn't been touched in years.</p><cite>Dillon K., Google review</cite></blockquote>
+    <blockquote><span class="s">★★★★★</span><p>"They responded quickly, showed up on time, and got straight to work." An efficient, professional crew.</p><cite>Soledad V., Google review</cite></blockquote>
+    <blockquote><span class="s">★★★★★</span><p>Called them for an emergency and they rescued a cat stuck up a palm tree in minutes. "Great service and response time."</p><cite>Santiago P., Google review</cite></blockquote>
+   </div>
+  </div>
+ </section>
+
+ <section class="area" id="area">
+  <div class="wrap">
+   <h2>Serving the Rio Grande Valley</h2>
+   <p class="sub">Based in the heart of the Valley. Don't see your town? Ask, we probably cover it.</p>
+   <div class="cities" id="cities"></div>
+  </div>
+ </section>
+
+ <section class="cta">
+  <div class="wrap">
+   <h2>Got a tree problem?</h2>
+   <p>Send a few photos and we'll get back to you with a price.</p>
+   <a class="btn y" href="#quote">Start my quote</a>
+  </div>
+ </section>
+</main>
+
+<main id="quote-view">
+ <div class="wrap">
+  <a href="#top" data-go="home">← Back to home</a>
+  <h1 style="margin-top:16px">Get a free quote</h1>
+  <p class="sub">Takes about a minute. We reply fast, and the assistant answers after hours.</p>
+  <div class="qgrid">
+   <form id="qform" novalidate>
+    <div class="prog" id="prog"><i></i><i></i><i></i><i></i></div>
+    <fieldset class="on">
+     <legend>What do you need?</legend><p class="hint">Pick all that apply.</p>
+     <div class="chips" id="qsvc"></div>
+    </fieldset>
+    <fieldset>
+     <legend>About the job</legend><p class="hint">Rough answers are fine.</p>
+     <div class="row">
+      <label class="f">How many trees or stumps?<select id="qty"><option>1</option><option>2 to 3</option><option>4 to 10</option><option>More than 10</option></select></label>
+      <label class="f">Approximate height<select id="ht"><option>Under 15 ft</option><option>15 to 30 ft</option><option>30 to 50 ft</option><option>Over 50 ft</option><option>Not sure</option></select></label>
+     </div>
+     <div class="row">
+      <label class="f">Property type<select id="ptype"><option>Home</option><option>Business</option><option>City or school district</option><option>Other</option></select></label>
+      <label class="f">When do you need it?<select id="when"><option>As soon as possible</option><option>Within 2 weeks</option><option>This month</option><option>Just getting prices</option><option>Emergency, storm damage</option></select></label>
+     </div>
+     <label class="f">Near power lines or a building?<select id="risk"><option>No</option><option>Near a building</option><option>Near power lines</option><option>Not sure</option></select></label>
+     <label class="f">Photos (optional)<input type="file" id="photos" accept="image/*" multiple></label>
+     <div class="thumbs" id="thumbs"></div>
+    </fieldset>
+    <fieldset>
+     <legend>Where is it?</legend><p class="hint">So we can plan the visit.</p>
+     <label class="f">Street address<input id="addr" autocomplete="street-address" placeholder="123 Main St"></label>
+     <label class="f">City<select id="city"></select></label>
+     <label class="f">Anything else we should know?<textarea id="notes" placeholder="Gate code, dogs in the yard, tree is leaning, etc."></textarea></label>
+    </fieldset>
+    <fieldset>
+     <legend>How do we reach you?</legend><p class="hint">We'll text or call with your quote.</p>
+     <div class="row">
+      <label class="f">Name<input id="name" autocomplete="name"></label>
+      <label class="f">Phone<input id="phone" type="tel" autocomplete="tel" placeholder="(956) 555-0123"></label>
+     </div>
+     <label class="f">Email (optional)<input id="email" type="email" autocomplete="email"></label>
+     <label class="f">Best way to reach you<select id="pref"><option>Text message</option><option>Phone call</option><option>Email</option></select></label>
+    </fieldset>
+    <div id="donebox" class="done" hidden></div>
+    <p class="err" id="err" role="alert"></p>
+    <div class="nav" id="qnav"><button type="button" class="btn o" id="back">Back</button><button type="submit" class="btn y" id="fwd">Next</button></div>
+   </form>
+   <aside class="aside">
+    <h3>What happens next</h3>
+    <ul><li>Your request goes straight to the owner's phone.</li><li>If we miss your call, you get a text back right away.</li><li>Most quotes go out the same or next day.</li></ul>
+    <h3 style="margin-top:22px">Rather talk?</h3>
+    <p style="margin:6px 0 14px">Call <b>(956) 756-4128</b>, open 24 hours.<br>Email <a href="mailto:jangel8913@gmail.com">jangel8913@gmail.com</a></p>
+    <a class="btn o" href="tel:+19567564128">Call now</a>
+    <p class="demo">Preview: this form doesn't send anything yet.</p>
+   </aside>
+  </div>
+ </div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><img src="img/logo-mark.png" alt="" width="56" style="background:#fff;border-radius:50%;padding:6px;margin-bottom:10px"><br><b>RGV Tree Care</b><br>Quality services, reasonable prices<br>Rio Grande Valley, Texas</div>
+  <div><b>Follow us</b><br><a href="https://www.facebook.com/jangel8913" target="_blank" rel="noopener">Facebook: RGV TREE CARE</a></div>
+  <div><b>Call or text</b><br>(956) 756-4128<br>Open 24 hours<br><a href="mailto:jangel8913@gmail.com">jangel8913@gmail.com</a></div>
+  <div><b>Services</b><br>Tree removal · Trimming and pruning<br>Stump removal · Stump grinding</div>
+ </div>
+</footer>
+
+<button id="chatbtn" type="button" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>Chat with us</button>
+<div id="chat" role="dialog" aria-label="Chat assistant">
+ <div class="top"><div><b>RGV Tree Care assistant</b><small>Answers 24/7 · Preview</small></div><button type="button" id="chatx" aria-label="Close chat">×</button></div>
+ <div id="msgs" aria-live="polite"></div>
+ <div class="qr" id="qr"></div>
+ <form id="chatf"><input id="chatin" placeholder="Type a message" aria-label="Message"><button>Send</button></form>
+</div>
+
+<script>
+{
+const ic={
+ rem:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M24 6l10 13h-6l8 10H12l8-10h-6z"/><path d="M24 29v12"/><path d="M6 38l36-30" stroke="#c0392b"/></svg>',
+ trim:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="14" cy="34" r="5"/><circle cx="14" cy="14" r="5"/><path d="M18 17l24 15M18 31l24-15"/></svg>',
+ stump:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="24" cy="20" rx="14" ry="5"/><path d="M10 20v12c0 3 6 5 14 5s14-2 14-5V20"/><path d="M8 40l4-4M40 40l-4-4"/><circle cx="24" cy="20" r="2"/></svg>',
+ grind:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="12"/><path d="M24 8v6M24 34v6M8 24h6M34 24h6M13 13l4 4M31 31l4 4M13 35l4-4M31 17l4-4"/></svg>'};
+const svc=[
+ ['rem','Tree removal','Dead, leaning, storm-damaged or in the way. We take it down in sections when space is tight, then haul it all off.'],
+ ['trim','Trimming and pruning','Palm cleanups, crown thinning, deadwood and clearance from roofs, lines and streets to keep trees healthy and safe.'],
+ ['stump','Stump removal','Full removal of stumps and root balls with machinery, so the spot is ready for planting, concrete or sod.'],
+ ['grind','Stump grinding','We grind stumps below grade and leave the area level, the quick and tidy way to get rid of what\'s left.']];
+document.getElementById('svc').innerHTML=svc.map(s=>`<article>${ic[s[0]]}<h3>${s[1]}</h3><p>${s[2]}</p></article>`).join('');
+
+const slides=[
+ ['p3','Dead palm removal','Climber taking it down in sections near a building'],
+ ['p4','Dead tree takedown beside a home','Careful climb work over the roofline'],
+ ['p2','Removal, cut and stacked','Trunks cut to rounds, ready for haul-off'],
+ ['p7','Root ball excavation','Machine work to clear stumps and roots'],
+ ['p0','Date palm cleanup','Trimmed and shaped on a residential corner'],
+ ['p8','Palm grove maintenance','Commercial grounds kept clean and safe']];
+const track=document.getElementById('track'),dots=document.getElementById('dots');
+track.innerHTML=slides.map(s=>`<figure class="slide"><img src="img/${s[0]}.jpg" alt="${s[1]}" loading="lazy"><figcaption><b>${s[1]}</b><span>${s[2]}</span></figcaption></figure>`).join('');
+dots.innerHTML=slides.map((s,i)=>`<button type="button" aria-label="Go to project ${i+1}"></button>`).join('');
+const items=[...track.children],db=[...dots.children];
+let cur=0;
+const go=i=>{cur=(i+items.length)%items.length;track.scrollTo({left:items[cur].offsetLeft-track.offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+const mark=()=>{const x=track.scrollLeft;let best=0;items.forEach((el,i)=>{if(Math.abs(el.offsetLeft-track.offsetLeft-x)<Math.abs(items[best].offsetLeft-track.offsetLeft-x))best=i});cur=best;db.forEach((d,i)=>d.setAttribute('aria-current',i===best))};
+track.addEventListener('scroll',()=>requestAnimationFrame(mark));mark();
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+db.forEach((d,i)=>d.onclick=()=>go(i));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+let auto=setInterval(()=>{if(!document.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.body.classList.contains('q')===false){const r=track.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)go(cur+1)}},5000);
+['pointerdown','wheel','focusin'].forEach(ev=>track.addEventListener(ev,()=>clearInterval(auto),{once:true}));
+
+const cities=['Weslaco','McAllen','Edinburg','Mission','Pharr','San Juan','Alamo','Donna','Mercedes','Harlingen','Brownsville','Elsa','Edcouch','La Feria','Progreso','Hidalgo'];
+document.getElementById('cities').innerHTML=cities.map(c=>`<span>${c}</span>`).join('');
+document.getElementById('city').innerHTML=cities.concat('Other').map(c=>`<option>${c}</option>`).join('');
+
+/* routing */
+const route=()=>{const q=location.hash==='#quote';document.body.classList.toggle('q',q);if(q)scrollTo(0,0)};
+addEventListener('hashchange',route);route();
+document.querySelectorAll('[data-go=home]').forEach(a=>a.addEventListener('click',()=>{if(document.body.classList.contains('q')){document.body.classList.remove('q')}}));
+
+/* quote form */
+const qsvc=document.getElementById('qsvc');
+qsvc.innerHTML=svc.map(s=>`<label><input type="checkbox" name="svc" value="${s[1]}">${s[1]}</label>`).join('')+'<label><input type="checkbox" name="svc" value="Storm cleanup">Storm or emergency cleanup</label><label><input type="checkbox" name="svc" value="Not sure">Not sure, need advice</label>';
+const fs=[...document.querySelectorAll('#qform fieldset')],bars=[...document.querySelectorAll('#prog i')];
+const err=document.getElementById('err'),back=document.getElementById('back'),fwd=document.getElementById('fwd');
+let step=0;
+const show=()=>{fs.forEach((f,i)=>f.classList.toggle('on',i===step));bars.forEach((b,i)=>b.classList.toggle('on',i<=step));back.style.visibility=step?'visible':'hidden';fwd.textContent=step===fs.length-1?'Send my request':'Next';err.textContent=''};
+const val=id=>document.getElementById(id).value.trim();
+const check=()=>{
+ if(step===0&&!qsvc.querySelector('input:checked'))return 'Pick at least one service.';
+ if(step===2&&!val('addr'))return 'Add the street address.';
+ if(step===3){if(!val('name'))return 'Add your name.';if(val('phone').replace(/\D/g,'').length<10)return 'Add a 10-digit phone number.'}
+ return ''};
+back.onclick=()=>{if(step>0){step--;show()}};
+document.getElementById('qform').addEventListener('submit',e=>{
+ e.preventDefault();const m=check();if(m){err.textContent=m;return}
+ if(step<fs.length-1){step++;show();return}
+ const picked=[...qsvc.querySelectorAll('input:checked')].map(i=>i.value).join(', ');
+ fs.forEach(f=>f.classList.remove('on'));document.getElementById('qnav').hidden=true;err.textContent='';bars.forEach(b=>b.classList.add('on'));
+ const d=document.getElementById('donebox');d.hidden=false;
+ d.innerHTML='<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#d7f23a"/><path d="M18 33l9 9 19-20" stroke="#0f2a1c" stroke-width="5" fill="none"/></svg><h2 style="margin:14px 0 8px">Request received</h2><p></p><p class="demo">Preview only: nothing was sent.</p>';
+ d.querySelector('p').textContent=`Thanks, ${val('name').split(' ')[0]}. We've got your request for ${picked.toLowerCase()} in ${val('city')}. Expect a ${document.getElementById('pref').value.toLowerCase()} from us soon.`;
+});
+document.getElementById('photos').addEventListener('change',e=>{const t=document.getElementById('thumbs');t.innerHTML='';[...e.target.files].slice(0,8).forEach(f=>{const i=new Image();i.src=URL.createObjectURL(f);i.alt='';t.appendChild(i)})});
+show();
+
+/* chat assistant */
+const chat=document.getElementById('chat'),cb=document.getElementById('chatbtn'),msgs=document.getElementById('msgs'),qr=document.getElementById('qr');
+const say=(t,who)=>{const d=document.createElement('div');d.className='m '+who;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight};
+const replies={
+ quote:['Happy to help with a price. The quickest way is our quote form, it takes about a minute and you can add photos.',['Open quote form','What services?']],
+ services:['We do tree removal, trimming and pruning, stump removal and stump grinding, for homes, businesses, cities and school districts.',['Get a quote','Service area']],
+ area:['We\'re based in Weslaco and cover the Rio Grande Valley: McAllen, Edinburg, Mission, Pharr, Harlingen, Brownsville and more.',['Get a quote','Hours']],
+ hours:['We\'re open 24 hours. Call (956) 756-4128 or email jangel8913@gmail.com anytime, or leave your details here and we\'ll reach out first thing.',['Get a quote','Emergency']],
+ emergency:['Sorry you\'re dealing with that. If a tree is on a house or power line, stay clear and call (956) 756-4128 now. For downed lines call AEP Texas or 911.',['Call now','Get a quote']],
+ price:['Every job is different, it depends on the tree size, access and how close it is to buildings or lines. Send a few photos with the quote form and we\'ll give you an exact price.',['Open quote form']],
+ fallback:['Thanks! I can help with quotes, services, hours and our service area. Or leave your name and number and the owner will call you back.',['Get a quote','Services','Hours']]};
+const map={'Get a quote':'quote','Open quote form':'form','What services?':'services','Services':'services','Service area':'area','Hours':'hours','Emergency':'emergency','Call now':'call'};
+const qrs=list=>{qr.innerHTML='';list.forEach(l=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.onclick=()=>pick(l);qr.appendChild(b)})};
+const answer=k=>{const r=replies[k];setTimeout(()=>{say(r[0],'b');qrs(r[1])},450)};
+const pick=l=>{say(l,'u');const k=map[l];if(k==='form'){say('Opening the quote form for you.','b');location.hash='quote';return}if(k==='call'){say('Call us at (956) 756-4128, we pick up 24 hours.','b');qrs(['Get a quote']);return}answer(k)};
+const guess=t=>{t=t.toLowerCase();if(/price|cost|how much|cuanto|precio/.test(t))return'price';if(/quote|estimate|cotiz/.test(t))return'quote';if(/storm|fell|fallen|emergenc|power line|urgent/.test(t))return'emergency';if(/hour|open|time|when/.test(t))return'hours';if(/where|area|city|town|mcallen|harlingen|edinburg|brownsville|mission|pharr/.test(t))return'area';if(/stump|grind|trim|prun|remov|cut|palm|service/.test(t))return'services';return'fallback'};
+let started=false;
+const toggle=o=>{chat.classList.toggle('open',o);cb.setAttribute('aria-expanded',o);if(o&&!started){started=true;say('Hi! I\'m the RGV Tree Care assistant. I can help 24/7 with quotes, services and scheduling. What can I do for you?','b');qrs(['Get a quote','Services','Hours','Emergency'])}if(o)document.getElementById('chatin').focus()};
+cb.onclick=()=>toggle(!chat.classList.contains('open'));
+document.getElementById('chatx').onclick=()=>toggle(false);
+document.getElementById('chatf').addEventListener('submit',e=>{e.preventDefault();const i=document.getElementById('chatin'),t=i.value.trim();if(!t)return;i.value='';say(t,'u');qr.innerHTML='';answer(guess(t))});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&chat.classList.contains('open'))toggle(false)});
+}
+</script>
+</body>
+</html>
