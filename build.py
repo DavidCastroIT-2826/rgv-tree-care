@@ -10,7 +10,7 @@ TEL = "+19567564128"
 EMAIL = "jangel8913@gmail.com"
 FB = "https://www.facebook.com/jangel8913"
 GMAPS = "https://maps.google.com/?cid=5494866523919856525"
-MAP_EMBED = "https://maps.google.com/maps?q=RGV%20Tree%20Care%2C%20Donna%2C%20TX&z=11&output=embed"
+MAP_EMBED = "https://maps.google.com/maps?q=Donna%2C%20TX%2078537&z=11&output=embed"
 TOWN = "Donna, TX"
 
 CITIES = ["Donna", "Weslaco", "Alamo", "San Juan", "Pharr", "McAllen", "Edinburg", "Mission",
